@@ -44,27 +44,38 @@
 </p>
 
 ## Skills
-<!-- Skills: Programming Languages -->
+<!-- Skills: Languages -->
   <div style="flex-basis: 48%;">
-    <h3>Programming Languages</h3>
-    <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+    <h3>Languages</h3>
+    <img align="center" alt="Python" src="https://img.shields.io/badge/Python-164B78?style=for-the-badge">
+    <img align="center" alt="SQL" src="https://img.shields.io/badge/SQL-164B78?style=for-the-badge">
+    <img align="center" alt="DAX" src="https://img.shields.io/badge/DAX-164B78?style=for-the-badge">
   </div>
   
   <!-- Skills: Tools & Frameworks -->
   <div style="flex-basis: 48%;">
     <h3>Tools & Frameworks</h3>
-    <img align="center" alt="VScode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
-    <img align="center" alt="Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg">
-    <img align="center" alt="git" height="30" width="40" src="https://github.com/kirito666coder/Skill-icons/blob/main/public/icons/git.svg">
-    <img align="center" alt="GitHub" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
-    <img align="center" alt="SQL" height="30" width="40" src="https://www.svgrepo.com/show/331760/sql-database-generic.svg">
-    <img align="center" alt="claude" height="30" width="40" src="https://github.com/kirito666coder/Skill-icons/blob/main/public/icons/claude.svg">
+    <img align="center" alt="Power BI" src="https://img.shields.io/badge/Power%20BI-164B78?style=for-the-badge">
+    <img align="center" alt="Excel" src="https://img.shields.io/badge/Excel-164B78?style=for-the-badge">
+    <img align="center" alt="VS Code" src="https://img.shields.io/badge/VS%20Code-164B78?style=for-the-badge">
+    <img align="center" alt="Jupyter" src="https://img.shields.io/badge/Jupyter-164B78?style=for-the-badge">
+    <img align="center" alt="Git" src="https://img.shields.io/badge/Git-164B78?style=for-the-badge">
+    <img align="center" alt="GitHub" src="https://img.shields.io/badge/GitHub-164B78?style=for-the-badge">
+    <img align="center" alt="Claude" src="https://img.shields.io/badge/Claude-164B78?style=for-the-badge">
   </div>
   
   <!-- Skills: Libraries -->
   <div style="flex-basis: 48%;">
     <h3>Libraries</h3>
-    <img align="center" alt="Numpy" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg">
-    <img align="center" alt="Pandas" src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-    <img align="center" alt="Seaborn" src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/>
+    <img align="center" alt="NumPy" src="https://img.shields.io/badge/NumPy-164B78?style=for-the-badge">
+    <img align="center" alt="Pandas" src="https://img.shields.io/badge/Pandas-164B78?style=for-the-badge">
+    <img align="center" alt="Seaborn" src="https://img.shields.io/badge/Seaborn-164B78?style=for-the-badge">
+    <img align="center" alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-164B78?style=for-the-badge">
+  </div>
+
+  <!-- Skills: Databases -->
+  <div style="flex-basis: 48%;">
+    <h3>Databases</h3>
+    <img align="center" alt="MySQL" src="https://img.shields.io/badge/MySQL-164B78?style=for-the-badge">
+    <img align="center" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-164B78?style=for-the-badge">
   </div>
