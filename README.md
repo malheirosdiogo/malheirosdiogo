@@ -34,13 +34,9 @@
 ---
 
 <!-- Links -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogormalheiros/)
-
+## Links
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diogormalheiros/) [![My Portfolio](https://img.shields.io/badge/My%20Portfolio-0077B5?style=for-the-badge)](https://malheirosdiogo.github.io)
 ---
-
-<!-- Portfolio -->
- ## Portfolio
-👷 I'm working on this...
 
 <!-- GIF -->
 <p align="left">
