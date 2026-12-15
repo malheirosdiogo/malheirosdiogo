@@ -1,7 +1,7 @@
 <!--titulo-->
 <div id="user-content-toc">
     <ul align="center">
-        <summary><h1 style="display: inline-block">"Hello, World!"</h1></summary>
+        <summary><h1 style="display: inline-block">"Hey, I'm Diogo!"</h1></summary>
     </ul>
 </div>
 
@@ -9,7 +9,7 @@
 
 <!-- Presentation -->
 <p>
-  I'm Diogo! A beginner technology student from Brazil.
+  A beginner technology student from Brazil.
 
   - 🌱 I’m currently studying Data Science and Database at [Impacta University Center](https://www.impacta.edu.br/).
     
